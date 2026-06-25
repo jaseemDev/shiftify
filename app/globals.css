@@ -1,8 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --shift-morning: #fef3c7;
+  --shift-morning-border: #f59e0b;
+  --shift-evening: #ede9fe;
+  --shift-evening-border: #7c3aed;
 }
 
 @theme inline {
@@ -14,8 +16,8 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #ffffff;
+    --foreground: oklch(20.8% 0.042 265.755);
   }
 }
 
